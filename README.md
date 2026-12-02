@@ -1,2 +1,76 @@
-# RF-Signal-Analyzer
-Raspberry Pi-based RF signal analyzer using RTL-SDR, Python, and FFT for frequency spectrum analysis.
+
+# RF Signal Analyzer
+
+A Raspberry Pi-based radio frequency (RF) signal analyzer using
+software-defined radio (SDR) and digital signal processing (DSP)
+to capture, process, and visualize real-world RF signals.
+
+## Project Overview
+
+This project explores how software-defined radios can be used
+to analyze the electromagnetic spectrum. The system captures
+raw IQ samples and applies a Fast Fourier Transform (FFT) to
+identify dominant frequencies and visualize signal power.
+
+## Hardware
+
+- Raspberry Pi 5 (8 GB)
+- RTL-SDR USB receiver
+- RF antenna
+- Windows development workstation
+
+## Software & Technologies
+
+- Python
+- NumPy
+- Matplotlib
+- Linux
+- RTL-SDR utilities
+- SSH
+- Fast Fourier Transform (FFT)
+
+## System Architecture
+
+RF Antenna → RTL-SDR → Raspberry Pi 5 → IQ Samples
+→ FFT Processing → Spectrum Visualization
+
+## Features
+
+- Real-world RF signal acquisition
+- Frequency-domain signal analysis
+- Dominant frequency identification
+- Relative signal power measurement
+- RF spectrum visualization
+
+## Experimental Results
+
+| Measurement | Result |
+|---|---:|
+| Dominant frequency | 101.53 MHz |
+| Relative peak level | 74.57 dB |
+| Relative average level | 25.24 dB |
+| Peak above average | 49.33 dB |
+
+Power measurements are relative and do not represent
+calibrated absolute power in dBm.
+
+## Engineering Skills Developed
+
+- Digital signal processing
+- Software-defined radio
+- Hardware and software integration
+- Linux-based development
+- Python programming
+- Experimental data analysis
+- Technical troubleshooting
+
+## Future Improvements
+
+- Real-time spectrum visualization
+- Automated frequency scanning
+- Signal classification
+- Calibrated signal power measurements
+
+## Project Portfolio
+
+[View the full project write-up](https://eudiaz.github.io/rf-signal-analyzer.html)
