@@ -18,6 +18,18 @@ identify dominant frequencies and visualize signal power.
 - RTL-SDR USB receiver
 - RF antenna
 - Windows development workstation
+- 
+### Hardware Setup
+
+<p align="center">
+  <img src="images/set-up.jpeg" width="45%">
+  <img src="images/rtl-sdr.jpeg" width="45%">
+</p>
+
+<p align="center">
+  Raspberry Pi 5 and RTL-SDR hardware setup
+</p>
+
 
 ## Software & Technologies
 
@@ -53,6 +65,17 @@ RF Antenna → RTL-SDR → Raspberry Pi 5 → IQ Samples
 
 Power measurements are relative and do not represent
 calibrated absolute power in dBm.
+
+### RF Spectrum Visualization
+
+#### Frequency Spectrum Analysis
+
+![RF Spectrum](images/rf_spectrum.png)
+
+#### 102 MHz Spectrum Analysis
+
+![102 MHz Spectrum](images/rf_spectrum_102MHz.png)
+
 
 ## Engineering Skills Developed
 
