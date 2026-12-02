@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# RF Signal Analyzer - Raw IQ captures
+*.bin
+*.iq
+*.raw
+
+# Generated spectrum output
+/rf_spectrum.png
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
